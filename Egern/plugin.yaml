@@ -18,8 +18,8 @@ body_rewrites:
       find: loon://import\?plugin=
       replace: egern:///modules/new?url=
   - response_regex:
-      match: https://xingjiu29\.github\.io/XinG9/
-      find: loon://import\?plugin=
+      match: https://www\.nsloon\.com/openloon
+      find: import\?plugin=
       replace: egern:///modules/new?url=
 mitm:
   hostnames:
@@ -28,4 +28,4 @@ mitm:
       - hub.kelee.one
       - surge.qingr.moe
       - loonlab.103516.xyz
-      - xingjiu29.github.io
+      - www.nsloon.com
